@@ -22,6 +22,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vaishnavi276/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/Vaishnavi276/DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi276/DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/Vaishnavi276/DSA/tree/master/0322-coin-change) |
 | [0622-design-circular-queue](https://github.com/Vaishnavi276/DSA/tree/master/0622-design-circular-queue) |
@@ -42,6 +43,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0160-intersection-of-two-linked-lists](https://github.com/Vaishnavi276/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi276/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Vaishnavi276/DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/Vaishnavi276/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Linked List
 |  |
@@ -65,6 +67,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0066-plus-one](https://github.com/Vaishnavi276/DSA/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Vaishnavi276/DSA/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Vaishnavi276/DSA/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/Vaishnavi276/DSA/tree/master/0282-expression-add-operators) |
 ## Recursion
 |  |
@@ -97,6 +100,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Vaishnavi276/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Vaishnavi276/DSA/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/Vaishnavi276/DSA/tree/master/0875-koko-eating-bananas) |
 ## Divide and Conquer
@@ -142,6 +146,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0088-merge-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi276/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Vaishnavi276/DSA/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
 ## Backtracking
 |  |
 | ------- |
@@ -180,6 +185,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Vaishnavi276/DSA/tree/master/0078-subsets) |
+| [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Range Minimum/Maximum Query
 |  |

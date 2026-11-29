@@ -20,6 +20,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0084-largest-rectangle-in-histogram](https://github.com/Vaishnavi276/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vaishnavi276/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Vaishnavi276/DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi276/DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
@@ -43,6 +44,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0041-first-missing-positive](https://github.com/Vaishnavi276/DSA/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/Vaishnavi276/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Vaishnavi276/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi276/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Vaishnavi276/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
@@ -112,6 +114,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Vaishnavi276/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Vaishnavi276/DSA/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -150,6 +153,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | ------- |
 | [0015-3sum](https://github.com/Vaishnavi276/DSA/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi276/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Vaishnavi276/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
@@ -259,6 +263,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Vaishnavi276/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Data Stream
 |  |
@@ -277,4 +282,8 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vaishnavi276/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Vaishnavi276/DSA/tree/master/2073-time-needed-to-buy-tickets) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

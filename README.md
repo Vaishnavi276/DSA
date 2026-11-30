@@ -29,6 +29,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0322-coin-change](https://github.com/Vaishnavi276/DSA/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0622-design-circular-queue](https://github.com/Vaishnavi276/DSA/tree/master/0622-design-circular-queue) |
+| [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Vaishnavi276/DSA/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/Vaishnavi276/DSA/tree/master/0875-koko-eating-bananas) |
 | [0994-rotting-oranges](https://github.com/Vaishnavi276/DSA/tree/master/0994-rotting-oranges) |
@@ -286,4 +287,8 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->

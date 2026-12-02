@@ -17,6 +17,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0042-trapping-rain-water](https://github.com/Vaishnavi276/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Vaishnavi276/DSA/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Vaishnavi276/DSA/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Vaishnavi276/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Vaishnavi276/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Vaishnavi276/DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -48,6 +49,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaishnavi276/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vaishnavi276/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/Vaishnavi276/DSA/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/Vaishnavi276/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Vaishnavi276/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
@@ -283,6 +285,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 ## Matrix
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0994-rotting-oranges](https://github.com/Vaishnavi276/DSA/tree/master/0994-rotting-oranges) |
 ## Longest Common Subsequence
 |  |

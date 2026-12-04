@@ -29,6 +29,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0088-merge-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vaishnavi276/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Vaishnavi276/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0152-maximum-product-subarray](https://github.com/Vaishnavi276/DSA/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Vaishnavi276/DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi276/DSA/tree/master/0217-contains-duplicate) |
@@ -162,6 +163,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0072-edit-distance](https://github.com/Vaishnavi276/DSA/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/Vaishnavi276/DSA/tree/master/0097-interleaving-string) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vaishnavi276/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0152-maximum-product-subarray](https://github.com/Vaishnavi276/DSA/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/Vaishnavi276/DSA/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/Vaishnavi276/DSA/tree/master/0337-house-robber-iii) |
 | [1143-longest-common-subsequence](https://github.com/Vaishnavi276/DSA/tree/master/1143-longest-common-subsequence) |

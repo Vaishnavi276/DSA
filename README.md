@@ -41,6 +41,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0322-coin-change](https://github.com/Vaishnavi276/DSA/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Vaishnavi276/DSA/tree/master/0414-third-maximum-number) |
+| [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi276/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/Vaishnavi276/DSA/tree/master/0622-design-circular-queue) |
 | [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
@@ -156,6 +157,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0283-move-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -187,6 +189,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Vaishnavi276/DSA/tree/master/0414-third-maximum-number) |
+| [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 ## Backtracking
 |  |
 | ------- |
@@ -328,11 +331,13 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Vaishnavi276/DSA/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Vaishnavi276/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vaishnavi276/DSA/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |

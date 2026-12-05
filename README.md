@@ -50,6 +50,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0994-rotting-oranges](https://github.com/Vaishnavi276/DSA/tree/master/0994-rotting-oranges) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Vaishnavi276/DSA/tree/master/1019-next-greater-node-in-linked-list) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vaishnavi276/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1710-maximum-units-on-a-truck](https://github.com/Vaishnavi276/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Vaishnavi276/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 ## Hash Table
 |  |
@@ -190,6 +191,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Vaishnavi276/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
+| [1710-maximum-units-on-a-truck](https://github.com/Vaishnavi276/DSA/tree/master/1710-maximum-units-on-a-truck) |
 ## Backtracking
 |  |
 | ------- |
@@ -332,6 +334,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | ------- |
 | [0011-container-with-most-water](https://github.com/Vaishnavi276/DSA/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
+| [1710-maximum-units-on-a-truck](https://github.com/Vaishnavi276/DSA/tree/master/1710-maximum-units-on-a-truck) |
 ## Quicksort
 |  |
 | ------- |

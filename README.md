@@ -57,6 +57,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | ------- |
 | [0001-two-sum](https://github.com/Vaishnavi276/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaishnavi276/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/Vaishnavi276/DSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vaishnavi276/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/Vaishnavi276/DSA/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -88,6 +89,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0002-add-two-numbers](https://github.com/Vaishnavi276/DSA/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Vaishnavi276/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Vaishnavi276/DSA/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Vaishnavi276/DSA/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Vaishnavi276/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/Vaishnavi276/DSA/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Vaishnavi276/DSA/tree/master/0070-climbing-stairs) |
@@ -107,6 +109,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaishnavi276/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Vaishnavi276/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0013-roman-to-integer](https://github.com/Vaishnavi276/DSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vaishnavi276/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Vaishnavi276/DSA/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/Vaishnavi276/DSA/tree/master/0072-edit-distance) |

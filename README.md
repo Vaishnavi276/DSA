@@ -9,6 +9,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0001-two-sum](https://github.com/Vaishnavi276/DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Vaishnavi276/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/Vaishnavi276/DSA/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/Vaishnavi276/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Vaishnavi276/DSA/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Vaishnavi276/DSA/tree/master/0027-remove-element) |
@@ -110,6 +111,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vaishnavi276/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Vaishnavi276/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/Vaishnavi276/DSA/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/Vaishnavi276/DSA/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vaishnavi276/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Vaishnavi276/DSA/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/Vaishnavi276/DSA/tree/master/0072-edit-distance) |
@@ -372,4 +374,8 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vaishnavi276/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Vaishnavi276/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->

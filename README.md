@@ -19,6 +19,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0035-search-insert-position](https://github.com/Vaishnavi276/DSA/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Vaishnavi276/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Vaishnavi276/DSA/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/Vaishnavi276/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Vaishnavi276/DSA/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Vaishnavi276/DSA/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/Vaishnavi276/DSA/tree/master/0056-merge-intervals) |
@@ -61,6 +62,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0013-roman-to-integer](https://github.com/Vaishnavi276/DSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vaishnavi276/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/Vaishnavi276/DSA/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/Vaishnavi276/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Vaishnavi276/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Vaishnavi276/DSA/tree/master/0141-linked-list-cycle) |
@@ -115,6 +117,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vaishnavi276/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/Vaishnavi276/DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Vaishnavi276/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0049-group-anagrams](https://github.com/Vaishnavi276/DSA/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Vaishnavi276/DSA/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/Vaishnavi276/DSA/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/Vaishnavi276/DSA/tree/master/0097-interleaving-string) |
@@ -191,6 +194,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Vaishnavi276/DSA/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/Vaishnavi276/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Vaishnavi276/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Vaishnavi276/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0088-merge-sorted-array) |

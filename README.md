@@ -46,6 +46,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi276/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/Vaishnavi276/DSA/tree/master/0622-design-circular-queue) |
+| [0704-binary-search](https://github.com/Vaishnavi276/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Vaishnavi276/DSA/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/Vaishnavi276/DSA/tree/master/0875-koko-eating-bananas) |
@@ -156,6 +157,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vaishnavi276/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0704-binary-search](https://github.com/Vaishnavi276/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Vaishnavi276/DSA/tree/master/0875-koko-eating-bananas) |
 ## Divide and Conquer
 |  |

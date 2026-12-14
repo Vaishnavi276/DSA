@@ -154,6 +154,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0035-search-insert-position](https://github.com/Vaishnavi276/DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Vaishnavi276/DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Vaishnavi276/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vaishnavi276/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -441,4 +442,8 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Vaishnavi276/DSA/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Vaishnavi276/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

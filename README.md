@@ -46,6 +46,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vaishnavi276/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0322-coin-change](https://github.com/Vaishnavi276/DSA/tree/master/0322-coin-change) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0410-split-array-largest-sum](https://github.com/Vaishnavi276/DSA/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/Vaishnavi276/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi276/DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -166,6 +167,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vaishnavi276/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0410-split-array-largest-sum](https://github.com/Vaishnavi276/DSA/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Vaishnavi276/DSA/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Vaishnavi276/DSA/tree/master/0875-koko-eating-bananas) |
 ## Divide and Conquer
@@ -215,6 +217,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0152-maximum-product-subarray](https://github.com/Vaishnavi276/DSA/tree/master/0152-maximum-product-subarray) |
 | [0322-coin-change](https://github.com/Vaishnavi276/DSA/tree/master/0322-coin-change) |
 | [0337-house-robber-iii](https://github.com/Vaishnavi276/DSA/tree/master/0337-house-robber-iii) |
+| [0410-split-array-largest-sum](https://github.com/Vaishnavi276/DSA/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/Vaishnavi276/DSA/tree/master/0647-palindromic-substrings) |
 | [1143-longest-common-subsequence](https://github.com/Vaishnavi276/DSA/tree/master/1143-longest-common-subsequence) |
 ## Manacher
@@ -374,12 +377,14 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Vaishnavi276/DSA/tree/master/0238-product-of-array-except-self) |
+| [0410-split-array-largest-sum](https://github.com/Vaishnavi276/DSA/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi276/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Vaishnavi276/DSA/tree/master/0011-container-with-most-water) |
+| [0410-split-array-largest-sum](https://github.com/Vaishnavi276/DSA/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 | [1710-maximum-units-on-a-truck](https://github.com/Vaishnavi276/DSA/tree/master/1710-maximum-units-on-a-truck) |
 ## Quicksort

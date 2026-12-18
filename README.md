@@ -148,6 +148,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0214-shortest-palindrome](https://github.com/Vaishnavi276/DSA/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/Vaishnavi276/DSA/tree/master/0242-valid-anagram) |
 | [0282-expression-add-operators](https://github.com/Vaishnavi276/DSA/tree/master/0282-expression-add-operators) |
+| [0344-reverse-string](https://github.com/Vaishnavi276/DSA/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Vaishnavi276/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0443-string-compression](https://github.com/Vaishnavi276/DSA/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/Vaishnavi276/DSA/tree/master/0567-permutation-in-string) |
@@ -212,6 +213,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0189-rotate-array](https://github.com/Vaishnavi276/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0344-reverse-string](https://github.com/Vaishnavi276/DSA/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Vaishnavi276/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Vaishnavi276/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0443-string-compression](https://github.com/Vaishnavi276/DSA/tree/master/0443-string-compression) |

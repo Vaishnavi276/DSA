@@ -64,6 +64,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0977-squares-of-a-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Vaishnavi276/DSA/tree/master/0994-rotting-oranges) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Vaishnavi276/DSA/tree/master/1019-next-greater-node-in-linked-list) |
+| [1480-running-sum-of-1d-array](https://github.com/Vaishnavi276/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vaishnavi276/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1710-maximum-units-on-a-truck](https://github.com/Vaishnavi276/DSA/tree/master/1710-maximum-units-on-a-truck) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Vaishnavi276/DSA/tree/master/2073-time-needed-to-buy-tickets) |
@@ -413,6 +414,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0410-split-array-largest-sum](https://github.com/Vaishnavi276/DSA/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi276/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
+| [1480-running-sum-of-1d-array](https://github.com/Vaishnavi276/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Greedy
 |  |
 | ------- |

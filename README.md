@@ -63,6 +63,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Vaishnavi276/DSA/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/Vaishnavi276/DSA/tree/master/0875-koko-eating-bananas) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Vaishnavi276/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Vaishnavi276/DSA/tree/master/0994-rotting-oranges) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Vaishnavi276/DSA/tree/master/1019-next-greater-node-in-linked-list) |
@@ -99,6 +100,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0525-contiguous-array](https://github.com/Vaishnavi276/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi276/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/Vaishnavi276/DSA/tree/master/0567-permutation-in-string) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Vaishnavi276/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Linked List
 |  |
 | ------- |
@@ -420,6 +422,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0525-contiguous-array](https://github.com/Vaishnavi276/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi276/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Vaishnavi276/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1480-running-sum-of-1d-array](https://github.com/Vaishnavi276/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Greedy
 |  |

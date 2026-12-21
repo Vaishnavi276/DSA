@@ -67,6 +67,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0977-squares-of-a-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Vaishnavi276/DSA/tree/master/0994-rotting-oranges) |
 | [1019-next-greater-node-in-linked-list](https://github.com/Vaishnavi276/DSA/tree/master/1019-next-greater-node-in-linked-list) |
+| [1094-car-pooling](https://github.com/Vaishnavi276/DSA/tree/master/1094-car-pooling) |
 | [1480-running-sum-of-1d-array](https://github.com/Vaishnavi276/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vaishnavi276/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1710-maximum-units-on-a-truck](https://github.com/Vaishnavi276/DSA/tree/master/1710-maximum-units-on-a-truck) |
@@ -277,6 +278,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0414-third-maximum-number](https://github.com/Vaishnavi276/DSA/tree/master/0414-third-maximum-number) |
 | [0455-assign-cookies](https://github.com/Vaishnavi276/DSA/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1094-car-pooling](https://github.com/Vaishnavi276/DSA/tree/master/1094-car-pooling) |
 | [1710-maximum-units-on-a-truck](https://github.com/Vaishnavi276/DSA/tree/master/1710-maximum-units-on-a-truck) |
 ## Backtracking
 |  |
@@ -406,6 +408,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Vaishnavi276/DSA/tree/master/0054-spiral-matrix) |
+| [1094-car-pooling](https://github.com/Vaishnavi276/DSA/tree/master/1094-car-pooling) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Vaishnavi276/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Vaishnavi276/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -423,6 +426,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0560-subarray-sum-equals-k](https://github.com/Vaishnavi276/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Vaishnavi276/DSA/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Vaishnavi276/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1094-car-pooling](https://github.com/Vaishnavi276/DSA/tree/master/1094-car-pooling) |
 | [1480-running-sum-of-1d-array](https://github.com/Vaishnavi276/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Greedy
 |  |
@@ -508,6 +512,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vaishnavi276/DSA/tree/master/0347-top-k-frequent-elements) |
+| [1094-car-pooling](https://github.com/Vaishnavi276/DSA/tree/master/1094-car-pooling) |
 ## Bucket Sort
 |  |
 | ------- |

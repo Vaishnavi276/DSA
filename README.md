@@ -32,6 +32,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0074-search-a-2d-matrix](https://github.com/Vaishnavi276/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Vaishnavi276/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Vaishnavi276/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Vaishnavi276/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vaishnavi276/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -161,6 +162,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0058-length-of-last-word](https://github.com/Vaishnavi276/DSA/tree/master/0058-length-of-last-word) |
 | [0072-edit-distance](https://github.com/Vaishnavi276/DSA/tree/master/0072-edit-distance) |
 | [0076-minimum-window-substring](https://github.com/Vaishnavi276/DSA/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
 | [0097-interleaving-string](https://github.com/Vaishnavi276/DSA/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/Vaishnavi276/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Vaishnavi276/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -301,6 +303,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0047-permutations-ii](https://github.com/Vaishnavi276/DSA/tree/master/0047-permutations-ii) |
 | [0077-combinations](https://github.com/Vaishnavi276/DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Vaishnavi276/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
 | [0282-expression-add-operators](https://github.com/Vaishnavi276/DSA/tree/master/0282-expression-add-operators) |
 ## Stack
 |  |
@@ -396,6 +399,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
 | [0337-house-robber-iii](https://github.com/Vaishnavi276/DSA/tree/master/0337-house-robber-iii) |
 ## DP on Trees
 |  |
@@ -417,6 +421,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0054-spiral-matrix](https://github.com/Vaishnavi276/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Vaishnavi276/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
 | [0994-rotting-oranges](https://github.com/Vaishnavi276/DSA/tree/master/0994-rotting-oranges) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Vaishnavi276/DSA/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 ## Longest Common Subsequence

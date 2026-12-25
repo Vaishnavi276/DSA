@@ -35,6 +35,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Vaishnavi276/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/Vaishnavi276/DSA/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vaishnavi276/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Vaishnavi276/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/Vaishnavi276/DSA/tree/master/0152-maximum-product-subarray) |
@@ -304,6 +305,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0077-combinations](https://github.com/Vaishnavi276/DSA/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Vaishnavi276/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
+| [0090-subsets-ii](https://github.com/Vaishnavi276/DSA/tree/master/0090-subsets-ii) |
 | [0282-expression-add-operators](https://github.com/Vaishnavi276/DSA/tree/master/0282-expression-add-operators) |
 ## Stack
 |  |
@@ -339,6 +341,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Vaishnavi276/DSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/Vaishnavi276/DSA/tree/master/0090-subsets-ii) |
 | [0268-missing-number](https://github.com/Vaishnavi276/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Vaishnavi276/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Range Minimum/Maximum Query

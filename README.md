@@ -18,6 +18,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0033-search-in-rotated-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Vaishnavi276/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Vaishnavi276/DSA/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/Vaishnavi276/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Vaishnavi276/DSA/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/Vaishnavi276/DSA/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Vaishnavi276/DSA/tree/master/0042-trapping-rain-water) |
@@ -86,6 +87,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0013-roman-to-integer](https://github.com/Vaishnavi276/DSA/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vaishnavi276/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Vaishnavi276/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0037-sudoku-solver](https://github.com/Vaishnavi276/DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/Vaishnavi276/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/Vaishnavi276/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -299,6 +301,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Vaishnavi276/DSA/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Vaishnavi276/DSA/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/Vaishnavi276/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Vaishnavi276/DSA/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Vaishnavi276/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Vaishnavi276/DSA/tree/master/0047-permutations-ii) |
@@ -421,6 +424,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/Vaishnavi276/DSA/tree/master/0037-sudoku-solver) |
 | [0054-spiral-matrix](https://github.com/Vaishnavi276/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Vaishnavi276/DSA/tree/master/0074-search-a-2d-matrix) |
@@ -549,4 +553,12 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vaishnavi276/DSA/tree/master/0347-top-k-frequent-elements) |
+## Algorithm X
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Vaishnavi276/DSA/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/Vaishnavi276/DSA/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->

@@ -47,6 +47,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Vaishnavi276/DSA/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Vaishnavi276/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/Vaishnavi276/DSA/tree/master/0212-word-search-ii) |
 | [0217-contains-duplicate](https://github.com/Vaishnavi276/DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Vaishnavi276/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/Vaishnavi276/DSA/tree/master/0238-product-of-array-except-self) |
@@ -170,6 +171,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0097-interleaving-string](https://github.com/Vaishnavi276/DSA/tree/master/0097-interleaving-string) |
 | [0125-valid-palindrome](https://github.com/Vaishnavi276/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Vaishnavi276/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0212-word-search-ii](https://github.com/Vaishnavi276/DSA/tree/master/0212-word-search-ii) |
 | [0214-shortest-palindrome](https://github.com/Vaishnavi276/DSA/tree/master/0214-shortest-palindrome) |
 | [0242-valid-anagram](https://github.com/Vaishnavi276/DSA/tree/master/0242-valid-anagram) |
 | [0282-expression-add-operators](https://github.com/Vaishnavi276/DSA/tree/master/0282-expression-add-operators) |
@@ -311,6 +313,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0078-subsets](https://github.com/Vaishnavi276/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Vaishnavi276/DSA/tree/master/0090-subsets-ii) |
+| [0212-word-search-ii](https://github.com/Vaishnavi276/DSA/tree/master/0212-word-search-ii) |
 | [0282-expression-add-operators](https://github.com/Vaishnavi276/DSA/tree/master/0282-expression-add-operators) |
 ## Stack
 |  |
@@ -431,6 +434,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0073-set-matrix-zeroes](https://github.com/Vaishnavi276/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Vaishnavi276/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/Vaishnavi276/DSA/tree/master/0079-word-search) |
+| [0212-word-search-ii](https://github.com/Vaishnavi276/DSA/tree/master/0212-word-search-ii) |
 | [0994-rotting-oranges](https://github.com/Vaishnavi276/DSA/tree/master/0994-rotting-oranges) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/Vaishnavi276/DSA/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 ## Longest Common Subsequence
@@ -507,6 +511,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Vaishnavi276/DSA/tree/master/0014-longest-common-prefix) |
+| [0212-word-search-ii](https://github.com/Vaishnavi276/DSA/tree/master/0212-word-search-ii) |
 ## String Matching
 |  |
 | ------- |

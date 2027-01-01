@@ -121,6 +121,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 | [0002-add-two-numbers](https://github.com/Vaishnavi276/DSA/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Vaishnavi276/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Vaishnavi276/DSA/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/Vaishnavi276/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Vaishnavi276/DSA/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/Vaishnavi276/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/Vaishnavi276/DSA/tree/master/0061-rotate-list) |
@@ -230,6 +231,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Vaishnavi276/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/Vaishnavi276/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/Vaishnavi276/DSA/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Vaishnavi276/DSA/tree/master/0169-majority-element) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vaishnavi276/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
@@ -513,6 +515,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Vaishnavi276/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Vaishnavi276/DSA/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Ordered Set
 |  |
@@ -565,6 +568,7 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Vaishnavi276/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/Vaishnavi276/DSA/tree/master/0347-top-k-frequent-elements) |
 | [1094-car-pooling](https://github.com/Vaishnavi276/DSA/tree/master/1094-car-pooling) |
 ## Bucket Sort
@@ -584,4 +588,8 @@ My Data Structures and Algorithms practice, featuring LeetCode problems solved u
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Vaishnavi276/DSA/tree/master/0037-sudoku-solver) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Vaishnavi276/DSA/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
